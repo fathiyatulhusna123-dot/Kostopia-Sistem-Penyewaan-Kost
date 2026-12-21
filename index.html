@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kostopia — Kos dekat POLMED & USU</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="top">
+  <a class="brand" href="#">Kostopia<span>.</span></a>
+  <nav>
+    <a href="#search">Cari kos</a>
+    <button id="login">Masuk</button>
+    <button class="primary" id="register">Daftar</button>
+  </nav>
+</header>
+
+<main id="public">
+  <section class="hero">
+    <div>
+      <small>TEMPAT PULANG YANG NYAMAN</small>
+      <h1>Temukan kos yang<br><i>pas buat kamu.</i></h1>
+      <p>Temukan kos-kosan daerah kampus POLMED, USU, dan sekitarnya. Bandingkan lokasi, fasilitas, dan harga sebelum menentukan pilihan.</p>
+      <button class="primary" id="explore">Jelajahi kos ↗</button>
+    </div>
+
+            <div class="hero-art" style="background: #f3f0e6 !important; border: 2px solid #e6e0d4 !important;">
+      <svg viewBox="0 0 380 280" style="width:100%; height:100%; display:block;" xmlns="http://w3.org">
+        <!-- Latar Belakang Bentuk Organik Hijau Sage Pastel -->
+        <ellipse cx="145" cy="175" rx="88" ry="72" fill="#e2e7d8"/>
+        <ellipse cx="245" cy="145" rx="82" ry="68" fill="#d7decb"/>
+
+        <!-- Alas Rumput Sage & Garis Dasar Gelap -->
+        <path d="M58 258 Q58 242 74 242 L306 242 Q322 242 322 258 Z" fill="#b7c4ab" stroke="#30362d" stroke-width="2.5"/>
+        <rect x="48" y="236" width="284" height="7" rx="3.5" fill="#30362d"/>
+
+        <!-- Bangunan Samping Kanan -->
+        <rect x="226" y="114" width="76" height="122" fill="#fffdf7" stroke="#30362d" stroke-width="2.5"/>
+        <!-- Atap Kanan (Hijau Sage Gelap) -->
+        <polygon points="212,84 264,54 316,84" fill="#55644b"/>
+
+        <!-- Bangunan Utama Kiri (2 Lantai) -->
+        <rect x="86" y="84" width="140" height="152" fill="#fffdf7" stroke="#30362d" stroke-width="2.5"/>
+        <!-- Atap Utama Kiri (Hijau Sage Utama) -->
+        <polygon points="74,84 156,34 238,84" fill="#68785d"/>
+
+        <!-- Pembatas Lantai & Balkon Tengah -->
+        <rect x="86" y="158" width="140" height="5" fill="#30362d"/>
+        <rect x="108" y="143" width="96" height="15" fill="#f8f4e9" stroke="#30362d" stroke-width="2.2"/>
+        <line x1="132" y1="143" x2="132" y2="158" stroke="#30362d" stroke-width="2.2"/>
+        <line x1="156" y1="143" x2="156" y2="158" stroke="#30362d" stroke-width="2.2"/>
+        <line x1="180" y1="143" x2="180" y2="158" stroke="#30362d" stroke-width="2.2"/>
+
+        <!-- Jendela Lantai 2 Kiri -->
+        <g fill="#f8f4e9" stroke="#30362d" stroke-width="2.2">
+          <rect x="112" y="102" width="28" height="32" rx="2"/>
+          <line x1="126" y1="102" x2="126" y2="134" stroke-width="1.5"/>
+          <line x1="112" y1="118" x2="140" y2="118" stroke-width="1.5"/>
+
+          <rect x="172" y="102" width="28" height="32" rx="2"/>
+          <line x1="186" y1="102" x2="186" y2="134" stroke-width="1.5"/>
+          <line x1="172" y1="118" x2="200" y2="118" stroke-width="1.5"/>
+        </g>
+
+        <!-- Jendela Lantai 1 Kiri -->
+        <g fill="#f8f4e9" stroke="#30362d" stroke-width="2.2">
+          <rect x="112" y="178" width="28" height="34" rx="2"/>
+          <line x1="126" y1="178" x2="126" y2="212" stroke-width="1.5"/>
+          <line x1="112" y1="195" x2="140" y2="195" stroke-width="1.5"/>
+
+          <rect x="172" y="178" width="28" height="34" rx="2"/>
+          <line x1="186" y1="178" x2="186" y2="212" stroke-width="1.5"/>
+          <line x1="172" y1="195" x2="200" y2="195" stroke-width="1.5"/>
+        </g>
+
+        <!-- Jendela Bangunan Kanan -->
+        <g fill="#f8f4e9" stroke="#30362d" stroke-width="2.2">
+          <rect x="242" y="132" width="26" height="32" rx="2"/>
+          <line x1="255" y1="132" x2="255" y2="164" stroke-width="1.5"/>
+          <line x1="242" y1="148" x2="268" y2="148" stroke-width="1.5"/>
+
+          <rect x="242" y="178" width="26" height="34" rx="2"/>
+          <line x1="255" y1="178" x2="255" y2="212" stroke-width="1.5"/>
+          <line x1="242" y1="195" x2="268" y2="195" stroke-width="1.5"/>
+        </g>
+
+        <!-- Semak & Bunga Bulat di Kiri dan Kanan (Emas Hangat & Hijau Sage) -->
+        <circle cx="66" cy="230" r="11" fill="#8b9c7e" stroke="#30362d" stroke-width="2"/>
+        <circle cx="80" cy="233" r="7" fill="#e9cda0" stroke="#30362d" stroke-width="2"/>
+
+        <circle cx="305" cy="230" r="12" fill="#8b9c7e" stroke="#30362d" stroke-width="2"/>
+        <circle cx="288" cy="232" r="9" fill="#e9cda0" stroke="#30362d" stroke-width="2"/>
+      </svg>
+    </div>
+
+  </section>
+
+  <section id="search">
+    <div class="heading">
+      <div>
+        <small>PILIHAN DI SEKITAR POLMED & USU</small>
+        <h2>Kamar yang tersedia</h2>
+      </div>
+      <p>Masuk atau daftar untuk melihat kamar dan mengajukan pesanan.</p>
+    </div>
+    <div class="filters">
+      <input id="query" placeholder="Cari nama kos atau alamat">
+      <select id="street"><option value="">Semua jalan</option></select>
+      <select id="gender"><option value="">Semua jenis</option><option>Putri</option><option>Putra</option><option>Campuran</option></select>
+    </div>
+    <div id="publicList" class="grid"></div>
+  </section>
+</main>
+
+<main id="app" class="hidden"></main>
+
+<div id="modal" class="overlay hidden">
+  <section class="modal">
+    <button class="x" id="close">×</button>
+    <small>KOSTOPIA</small>
+    <h2 id="authTitle">Masuk</h2>
+    <p id="authText">Masuk untuk melanjutkan.</p>
+    <form id="authForm">
+      <label id="nameField" class="hidden">Nama lengkap<input id="name"></label>
+      <label>Daftar sebagai<select id="role"><option value="tenant">Penyewa kos</option><option value="owner">Pemilik kos</option></select></label>
+      <label>Email<input id="email" type="email" required></label>
+      <label>Kata sandi<input id="password" type="password" required minlength="4"></label>
+      <p id="authError" class="error"></p>
+      <button class="primary full" id="authSubmit">Masuk</button>
+    </form>
+    <p id="authSwitch"></p>
+    <small class="hint">Kostopia — Platform Pencarian Kos Sekitar POLMED & USU Medan.</small>
+  </section>
+</div>
+
+<div id="detail" class="overlay hidden">
+  <section class="detail">
+    <button class="x" id="detailClose">×</button>
+    <div id="detailBody"></div>
+  </section>
+</div>
+
+<div id="bookModal" class="overlay hidden">
+  <section class="modal">
+    <button type="button" class="x" id="bookClose">×</button>
+    <small>FORMULIR PEMESANAN</small>
+    <h2 id="bookKosName">Nama Kos</h2>
+    <p>Pilih durasi sewa dan metode pembayaran.</p>
+    <form id="bookForm">
+      <label>Durasi sewa
+        <select id="bookMonths">
+          <option value="1">1 Bulan</option>
+          <option value="3">3 Bulan</option>
+          <option value="6">6 Bulan</option>
+          <option value="12">12 Bulan (1 Tahun)</option>
+        </select>
+      </label>
+      <label>Metode pembayaran
+        <select id="bookMethod">
+          <option value="TRANSFER">Transfer Bank (BCA / Mandiri / BNI)</option>
+          <option value="QRIS">QRIS (Dana / OVO / GoPay / M-Banking)</option>
+        </select>
+      </label>
+      <div id="payInfo" style="background:#fdf2f8;padding:12px;border-radius:8px;margin:10px 0;font-size:13px"><b>Transfer Bank:</b> BCA 1234567890 a.n. Kostopia Medan</div>
+      <p style="display:flex;justify-content:space-between;align-items:center;margin:12px 0"><span>Total Pembayaran:</span><b id="bookTotal" style="font-size:18px">Rp0</b></p>
+      <button type="submit" class="primary full">Konfirmasi & Ajukan Pesanan</button>
+    </form>
+  </section>
+</div>
+
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
